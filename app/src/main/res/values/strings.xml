@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Android Lab Class</string>
+    <string name="title_activity_maps">Location Services &amp; Maps</string>
+    <string name="status_location_default">Location status will appear here</string>
+    <string name="form_title">Online User Registration</string>
+    <string name="form_subtitle">Fill out the information below to send your record</string>
+    <string name="hint_enter_name">e.g. Alex Morgan</string>
+    <string name="hint_enter_email">e.g. alex.morgan@example.com</string>
+    <string name="hint_enter_phone">e.g. +1 555-0199</string>
+    <string name="hint_enter_id">e.g. 101</string>
+    <string name="submit">Submit Registration</string>
+    <string name="clear">Clear Form</string>
+
+    <!-- Contact Module -->
+    <string name="header_contact_directory">Contact Directory Management</string>
+    <string name="label_fullname">Contact Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="label_record_id">Record ID (Required for Update / Delete)</string>
+    <string name="btn_save">Save Contact</string>
+    <string name="btn_update">Update Contact</string>
+    <string name="btn_delete">Delete Contact</string>
+    <string name="btn_view">View All</string>
+
+    <!-- Launcher Module -->
+    <string name="launcher_title">Lab Class Application Navigation</string>
+    <string name="launcher_subtitle">Choose an exercise layout below to launch</string>
+    <string name="nav_contact_manager">1. Contact Directory Management</string>
+    <string name="nav_internet_form">2. Online Registration Form</string>
+    <string name="nav_maps_view">3. Interactive Google Maps</string>
+    <string name="nav_demo_view">4. Quick Demo View</string>
+</resources>
